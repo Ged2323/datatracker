@@ -6,14 +6,87 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		69B0FF5C2FC2E23000538699 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69B0FF3C2FC2DED700538699 /* WidgetKit.framework */; };
+		69B0FF5D2FC2E23000538699 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69B0FF3E2FC2DED700538699 /* SwiftUI.framework */; };
+		69B0FF682FC2E23100538699 /* DataTrackerWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 69B0FF5B2FC2E23000538699 /* DataTrackerWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		69B0FFBB2FC30F4A00538699 /* DGCharts in Frameworks */ = {isa = PBXBuildFile; productRef = 69B0FFBA2FC30F4A00538699 /* DGCharts */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		69B0FF662FC2E23100538699 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 69B0FF072FC2D4C800538699 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69B0FF5A2FC2E23000538699;
+			remoteInfo = DataTrackerWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		69B0FF512FC2DED900538699 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				69B0FF682FC2E23100538699 /* DataTrackerWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69B0FFC12FC3109200538699 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		69B0FF0F2FC2D4C800538699 /* DataTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DataTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		69B0FF3C2FC2DED700538699 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		69B0FF3E2FC2DED700538699 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		69B0FF5B2FC2E23000538699 /* DataTrackerWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DataTrackerWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		69B0FF772FC2E4E800538699 /* DataTrackerWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DataTrackerWidgetExtension.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		69B0FF692FC2E23100538699 /* Exceptions for "DataTrackerWidget" folder in "DataTrackerWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 69B0FF5A2FC2E23000538699 /* DataTrackerWidgetExtension */;
+		};
+		69B0FFC82FC3162000538699 /* Exceptions for "DataTracker" folder in "DataTracker" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 69B0FF0E2FC2D4C800538699 /* DataTracker */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		69B0FF112FC2D4C800538699 /* DataTracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				69B0FFC82FC3162000538699 /* Exceptions for "DataTracker" folder in "DataTracker" target */,
+			);
 			path = DataTracker;
+			sourceTree = "<group>";
+		};
+		69B0FF5E2FC2E23000538699 /* DataTrackerWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				69B0FF692FC2E23100538699 /* Exceptions for "DataTrackerWidget" folder in "DataTrackerWidgetExtension" target */,
+			);
+			path = DataTrackerWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +96,16 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				69B0FFBB2FC30F4A00538699 /* DGCharts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69B0FF582FC2E23000538699 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69B0FF5D2FC2E23000538699 /* SwiftUI.framework in Frameworks */,
+				69B0FF5C2FC2E23000538699 /* WidgetKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,7 +115,10 @@
 		69B0FF062FC2D4C800538699 = {
 			isa = PBXGroup;
 			children = (
+				69B0FF772FC2E4E800538699 /* DataTrackerWidgetExtension.entitlements */,
 				69B0FF112FC2D4C800538699 /* DataTracker */,
+				69B0FF5E2FC2E23000538699 /* DataTrackerWidget */,
+				69B0FF3B2FC2DED700538699 /* Frameworks */,
 				69B0FF102FC2D4C800538699 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +127,18 @@
 			isa = PBXGroup;
 			children = (
 				69B0FF0F2FC2D4C800538699 /* DataTracker.app */,
+				69B0FF5B2FC2E23000538699 /* DataTrackerWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		69B0FF3B2FC2DED700538699 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				69B0FF3C2FC2DED700538699 /* WidgetKit.framework */,
+				69B0FF3E2FC2DED700538699 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -55,20 +151,46 @@
 				69B0FF0B2FC2D4C800538699 /* Sources */,
 				69B0FF0C2FC2D4C800538699 /* Frameworks */,
 				69B0FF0D2FC2D4C800538699 /* Resources */,
+				69B0FF512FC2DED900538699 /* Embed Foundation Extensions */,
+				69B0FFC12FC3109200538699 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				69B0FF672FC2E23100538699 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				69B0FF112FC2D4C800538699 /* DataTracker */,
 			);
 			name = DataTracker;
 			packageProductDependencies = (
+				69B0FFBA2FC30F4A00538699 /* DGCharts */,
 			);
 			productName = DataTracker;
 			productReference = 69B0FF0F2FC2D4C800538699 /* DataTracker.app */;
 			productType = "com.apple.product-type.application";
+		};
+		69B0FF5A2FC2E23000538699 /* DataTrackerWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 69B0FF6A2FC2E23100538699 /* Build configuration list for PBXNativeTarget "DataTrackerWidgetExtension" */;
+			buildPhases = (
+				69B0FF572FC2E23000538699 /* Sources */,
+				69B0FF582FC2E23000538699 /* Frameworks */,
+				69B0FF592FC2E23000538699 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				69B0FF5E2FC2E23000538699 /* DataTrackerWidget */,
+			);
+			name = DataTrackerWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = DataTrackerWidgetExtension;
+			productReference = 69B0FF5B2FC2E23000538699 /* DataTrackerWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,6 +205,9 @@
 					69B0FF0E2FC2D4C800538699 = {
 						CreatedOnToolsVersion = 26.1.1;
 					};
+					69B0FF5A2FC2E23000538699 = {
+						CreatedOnToolsVersion = 26.1.1;
+					};
 				};
 			};
 			buildConfigurationList = 69B0FF0A2FC2D4C800538699 /* Build configuration list for PBXProject "DataTracker" */;
@@ -94,18 +219,29 @@
 			);
 			mainGroup = 69B0FF062FC2D4C800538699;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				69B0FFB92FC30F4A00538699 /* XCRemoteSwiftPackageReference "Charts" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 69B0FF102FC2D4C800538699 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				69B0FF0E2FC2D4C800538699 /* DataTracker */,
+				69B0FF5A2FC2E23000538699 /* DataTrackerWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		69B0FF0D2FC2D4C800538699 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69B0FF592FC2E23000538699 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +258,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		69B0FF572FC2E23000538699 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		69B0FF672FC2E23100538699 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69B0FF5A2FC2E23000538699 /* DataTrackerWidgetExtension */;
+			targetProxy = 69B0FF662FC2E23100538699 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		69B0FF1A2FC2D4C900538699 /* Debug */ = {
@@ -251,11 +402,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DataTracker/DataTracker.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = G96EK89B4H;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DataTracker/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -283,11 +436,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = DataTracker/DataTracker.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = G96EK89B4H;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DataTracker/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -303,6 +458,68 @@
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		69B0FF6B2FC2E23100538699 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = DataTrackerWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G96EK89B4H;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DataTrackerWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DataTrackerWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.uplearned.DataTracker.DataTrackerWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		69B0FF6C2FC2E23100538699 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = DataTrackerWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G96EK89B4H;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DataTrackerWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DataTrackerWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.uplearned.DataTracker.DataTrackerWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -331,7 +548,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		69B0FF6A2FC2E23100538699 /* Build configuration list for PBXNativeTarget "DataTrackerWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69B0FF6B2FC2E23100538699 /* Debug */,
+				69B0FF6C2FC2E23100538699 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		69B0FFB92FC30F4A00538699 /* XCRemoteSwiftPackageReference "Charts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ChartsOrg/Charts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		69B0FFBA2FC30F4A00538699 /* DGCharts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 69B0FFB92FC30F4A00538699 /* XCRemoteSwiftPackageReference "Charts" */;
+			productName = DGCharts;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 69B0FF072FC2D4C800538699 /* Project object */;
 }
