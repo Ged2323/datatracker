@@ -14,8 +14,8 @@ struct HomeView: View {
 
     private var statusText: String {
         guard plan.dailyBurnRateGB > 0 else { return "No Data Yet" }
-        if plan.dailyBurnRateGB > plan.remainingDailyBudgetGB * 1.5 { return "Critical" }
-        if plan.dailyBurnRateGB > plan.remainingDailyBudgetGB { return "Over Pace" }
+        if plan.projectedTotalGB > plan.dataLimitGB * 1.1 { return "Critical" }
+        if plan.projectedTotalGB > plan.dataLimitGB { return "Over Pace" }
         return "On Track"
     }
 

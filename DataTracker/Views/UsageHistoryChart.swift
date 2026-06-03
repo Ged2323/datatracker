@@ -38,7 +38,12 @@ struct UsageHistoryChart: View {
     private var dailyBudgetGB: Double { plan.remainingDailyBudgetGB }
 
     private var filteredRecords: [DailyUsageRecord] {
-        let cutoff = Calendar.current.date(byAdding: .day, value: -timeRange.days, to: .now) ?? .now
+        let cutoff: Date
+        if timeRange == .month {
+            cutoff = Calendar.current.date(from: Calendar.current.dateComponents([.year, .month], from: .now)) ?? .now
+        } else {
+            cutoff = Calendar.current.date(byAdding: .day, value: -timeRange.days, to: .now) ?? .now
+        }
         return dailyRecords.filter { $0.date >= cutoff }
     }
 

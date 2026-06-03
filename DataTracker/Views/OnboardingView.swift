@@ -144,6 +144,8 @@ struct OnboardingView: View {
         )
         if let gb = Double(currentUsageText), gb > 0 {
             plan.cycleUsageBytes = Int64(gb * 1_000_000_000)
+            plan.initialCycleUsageGB = gb
+            plan.trackingStartDate = .now
         }
         context.insert(plan)
         NotificationManager.requestPermission()

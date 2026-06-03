@@ -12,6 +12,8 @@ final class DataPlan {
     var lastRawReceivedBytes: Int64
     var lastRawSentBytes: Int64
     var lastSampleDate: Date
+    var initialCycleUsageGB: Double = 0.0
+    var trackingStartDate: Date?
 
     init(name: String, dataLimitGB: Double, cycleLengthDays: Int, cycleStartDate: Date) {
         self.id = UUID()
@@ -23,6 +25,8 @@ final class DataPlan {
         self.lastRawReceivedBytes = 0
         self.lastRawSentBytes = 0
         self.lastSampleDate = .now
+        self.initialCycleUsageGB = 0.0
+        self.trackingStartDate = nil
     }
 
     var cycleUsageGB: Double { Double(cycleUsageBytes) / 1_000_000_000 }
@@ -41,11 +45,17 @@ final class DataPlan {
     }
 
     var dailyBurnRateGB: Double {
-        let days = max(1, Calendar.current.dateComponents([.day], from: cycleStartDate, to: .now).day ?? 1)
-        return cycleUsageGB / Double(days)
+        let trackedGB = max(0, cycleUsageGB - initialCycleUsageGB)
+        guard trackedGB > 0 else { return 0 }
+        let startDate = trackingStartDate ?? cycleStartDate
+        let days = max(1, Calendar.current.dateComponents([.day], from: startDate, to: .now).day ?? 1)
+        return trackedGB / Double(days)
     }
 
-    var projectedUsageGB: Double { min(dataLimitGB, dailyBurnRateGB * Double(cycleLengthDays)) }
+    var projectedTotalGB: Double {
+        guard dailyBurnRateGB > 0 else { return cycleUsageGB }
+        return cycleUsageGB + dailyBurnRateGB * Double(daysRemaining)
+    }
 
     var remainingDailyBudgetGB: Double {
         guard daysRemaining > 0 else { return 0 }
