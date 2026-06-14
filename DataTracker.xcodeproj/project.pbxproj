@@ -14,6 +14,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		696B3FFB2FDE31CA00D01696 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 69B0FF072FC2D4C800538699 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69B0FF0E2FC2D4C800538699;
+			remoteInfo = DataTracker;
+		};
 		69B0FF662FC2E23100538699 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 69B0FF072FC2D4C800538699 /* Project object */;
@@ -48,6 +55,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		696B3FF52FDE31CA00D01696 /* DataTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DataTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		69B0FF0F2FC2D4C800538699 /* DataTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DataTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		69B0FF3C2FC2DED700538699 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		69B0FF3E2FC2DED700538699 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
@@ -73,6 +81,11 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		696B3FF62FDE31CA00D01696 /* DataTrackerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DataTrackerUITests;
+			sourceTree = "<group>";
+		};
 		69B0FF112FC2D4C800538699 /* DataTracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -92,6 +105,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		696B3FF22FDE31CA00D01696 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		69B0FF0C2FC2D4C800538699 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -118,6 +138,7 @@
 				69B0FF772FC2E4E800538699 /* DataTrackerWidgetExtension.entitlements */,
 				69B0FF112FC2D4C800538699 /* DataTracker */,
 				69B0FF5E2FC2E23000538699 /* DataTrackerWidget */,
+				696B3FF62FDE31CA00D01696 /* DataTrackerUITests */,
 				69B0FF3B2FC2DED700538699 /* Frameworks */,
 				69B0FF102FC2D4C800538699 /* Products */,
 			);
@@ -128,6 +149,7 @@
 			children = (
 				69B0FF0F2FC2D4C800538699 /* DataTracker.app */,
 				69B0FF5B2FC2E23000538699 /* DataTrackerWidgetExtension.appex */,
+				696B3FF52FDE31CA00D01696 /* DataTrackerUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -144,6 +166,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		696B3FF42FDE31CA00D01696 /* DataTrackerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 696B3FFD2FDE31CA00D01696 /* Build configuration list for PBXNativeTarget "DataTrackerUITests" */;
+			buildPhases = (
+				696B3FF12FDE31CA00D01696 /* Sources */,
+				696B3FF22FDE31CA00D01696 /* Frameworks */,
+				696B3FF32FDE31CA00D01696 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				696B3FFC2FDE31CA00D01696 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				696B3FF62FDE31CA00D01696 /* DataTrackerUITests */,
+			);
+			name = DataTrackerUITests;
+			packageProductDependencies = (
+			);
+			productName = DataTrackerUITests;
+			productReference = 696B3FF52FDE31CA00D01696 /* DataTrackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		69B0FF0E2FC2D4C800538699 /* DataTracker */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 69B0FF1C2FC2D4C900538699 /* Build configuration list for PBXNativeTarget "DataTracker" */;
@@ -202,6 +247,10 @@
 				LastSwiftUpdateCheck = 2610;
 				LastUpgradeCheck = 2610;
 				TargetAttributes = {
+					696B3FF42FDE31CA00D01696 = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 69B0FF0E2FC2D4C800538699;
+					};
 					69B0FF0E2FC2D4C800538699 = {
 						CreatedOnToolsVersion = 26.1.1;
 					};
@@ -229,11 +278,19 @@
 			targets = (
 				69B0FF0E2FC2D4C800538699 /* DataTracker */,
 				69B0FF5A2FC2E23000538699 /* DataTrackerWidgetExtension */,
+				696B3FF42FDE31CA00D01696 /* DataTrackerUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		696B3FF32FDE31CA00D01696 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		69B0FF0D2FC2D4C800538699 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -251,6 +308,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		696B3FF12FDE31CA00D01696 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		69B0FF0B2FC2D4C800538699 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -268,6 +332,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		696B3FFC2FDE31CA00D01696 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69B0FF0E2FC2D4C800538699 /* DataTracker */;
+			targetProxy = 696B3FFB2FDE31CA00D01696 /* PBXContainerItemProxy */;
+		};
 		69B0FF672FC2E23100538699 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 69B0FF5A2FC2E23000538699 /* DataTrackerWidgetExtension */;
@@ -276,6 +345,48 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		696B3FFE2FDE31CA00D01696 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G96EK89B4H;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.uplearned.DataTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DataTracker;
+			};
+			name = Debug;
+		};
+		696B3FFF2FDE31CA00D01696 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = G96EK89B4H;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.uplearned.DataTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DataTracker;
+			};
+			name = Release;
+		};
 		69B0FF1A2FC2D4C900538699 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -532,6 +643,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		696B3FFD2FDE31CA00D01696 /* Build configuration list for PBXNativeTarget "DataTrackerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				696B3FFE2FDE31CA00D01696 /* Debug */,
+				696B3FFF2FDE31CA00D01696 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		69B0FF0A2FC2D4C800538699 /* Build configuration list for PBXProject "DataTracker" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
