@@ -1,0 +1,5 @@
+build/
+fastlane/api_keys/*.p8
+fastlane/screenshots/
+*.ipa
+*.dSYM.zip
