@@ -1,9 +1,9 @@
 default_platform(:ios)
 
 APP_STORE_CONNECT_API_KEY = app_store_connect_api_key(
-  key_id: "XXXXXXXXXX",
-  issuer_id: "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
-  key_filepath: "./fastlane/api_keys/AuthKey_XXXXXXXXXX.p8"
+  key_id: "C366B58XK9",
+  issuer_id: "69a6de7e-46e2-47e3-e053-5b8c7c11a4d1",
+  key_filepath: "./fastlane/api_keys/AuthKey_C366B58XK9.p8"
 )
 
 platform :ios do
