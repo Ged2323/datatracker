@@ -3,7 +3,7 @@ devices([
   "iPad Pro 13-inch (M5)"
 ])
 
-languages(["en-AU"])
+languages(["en-US"])
 
 scheme("DataTrackerUITests")
 output_directory("./fastlane/screenshots")
