@@ -8,6 +8,10 @@ APP_STORE_CONNECT_API_KEY = app_store_connect_api_key(
 
 platform :ios do
 
+  lane :screenshots do
+    snapshot
+  end
+
   lane :build do
     gym(
       scheme: "DataTracker",
@@ -44,6 +48,13 @@ platform :ios do
       submission_information: {
         export_compliance_uses_encryption: false,
         export_compliance_is_exempt: true
+      },
+      app_review_information: {
+        first_name: "Gerard",
+        last_name: "Grundy",
+        phone_number: "+61433486094",
+        email_address: "gerardgrundy@gmail.com",
+        review_notes: "DataTracker monitors cellular data usage on-device via network interfaces. No login or account needed. No network requests made by the app."
       }
     )
   end
